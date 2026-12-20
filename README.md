@@ -21,6 +21,7 @@
 python --version
 
 نصب و اجرا
+
 کلون کردن مخزن
 git clone https://github.com/amin_dane/dice-game.git
 cd dice-game
