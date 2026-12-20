@@ -27,6 +27,7 @@ git clone https://github.com/amin_dane/dice-game.git
 cd dice-game
 
 بعد از اجرای بازی این خروجی رو میبینی
+
 player 1: enter your name: Amin
 Hi Amin Wellcom
 player 2: enter your name: Hossein
